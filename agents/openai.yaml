@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书小红书卡片"
+  short_description: "按 T01-T11 TextCard 或 I01-I13 ImageCard 生成可编辑飞书白板"
+  default_prompt: "把我的内容制作成 1080x1440 的可编辑飞书白板小红书卡片；先列出每页使用的 TextCard 或 ImageCard 模板编号。"

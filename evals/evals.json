@@ -1,0 +1,29 @@
+{
+  "skill_name": "feishu-xhs-card",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "把这篇纯文字观点稿做成 6 张飞书白板小红书卡片，封面指定 T01，三点方法指定 T06。",
+      "expected_output": "生成 6 张独立 1080x1440 可编辑白板，正确使用 TextCard 编号并提供飞书链接和预览。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我有一张医学主图和两张局部细节图，先用 I07 做图片占位版，等我审核后再嵌图。",
+      "expected_output": "生成一张 I07 ImageCard 白板，占位符包含图片 ID、比例、职责与医学裁切约束，未提前嵌图。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "这套内容封面用 T01，第三页用 I05 做前后对比，第五页用 I11 放完整长截图。",
+      "expected_output": "在同一视觉系统中混用 TextCard 与 ImageCard，保留指定编号并输出逐页模板清单。",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "沿用之前飞书白板技能分享卡的风格，做一张 TextCard 和一张 ImageCard。",
+      "expected_output": "读取 Editable Editorial Grid 规范，用统一藏蓝粗线网格分别实现文字观点卡和图片证据卡，并保持节点可编辑。",
+      "files": []
+    }
+  ]
+}
